@@ -1,0 +1,13 @@
+### Get all users
+GET http://127.0.0.1:5000/users
+
+###
+
+POST http://127.0.0.1:5000/users
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "John",
+  "age": 22
+}
